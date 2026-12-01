@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# AYUSH ARORA
+# Chirag
 
 ### Python Developer • Linux Enthusiast • Curious Builder
 
